@@ -1,6 +1,6 @@
 # Mazos
 
-¡Dilo Ya! incluye **27 mazos** con **1,677 palabras**. Cada palabra es fácil, normal o difícil; ver [Cómo jugar](Como-jugar#dificultad).
+¡Dilo Ya! incluye **28 mazos** con **1,702 palabras**. Cada palabra es fácil, normal o difícil; ver [Cómo jugar](Como-jugar#dificultad).
 
 > Esta página se genera con `node scripts/wiki/build-decks-page.mjs` a partir de `packs/`. Para proponer palabras o un mazo nuevo, abre un [issue](https://github.com/matsukiender-star/SayItAlready/issues/new/choose) con la plantilla «Mazo nuevo o palabras».
 
@@ -17,6 +17,7 @@
 | 🎸 **Instrumentos musicales**<br>¡Tócalo con las manos imaginarias! | 60 (20/21/19) | Guitarra, Piano, Batería, Violín | Oboe, Flauta dulce, Tornamesa, Sitar |
 | 🚀 **Transportes**<br>Ruedas, alas, velas y cohetes. | 60 (20/20/20) | Coche, Avión, Barco, Bicicleta | Camión de basura, Hovercraft, Escalera eléctrica, Trajinera |
 | 🫀 **Partes del cuerpo**<br>Señala, toca... ¡pero no digas la palabra! | 60 (20/23/17) | Mano, Pie, Ojo, Nariz | Clavícula, Hígado, Riñón, Páncreas |
+| 🌍 **Banderas del mundo**<br>Tus amigos ven la bandera y te dan pistas del país. El primer mazo con imágenes. | 25 (8/8/9) | Japón, Francia, Italia, Alemania | Bélgica, Países Bajos, Austria, Polonia |
 
 ## 🎬 Entretenimiento
 
